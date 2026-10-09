@@ -9,7 +9,7 @@
 ---
 
 ## 💡 About Me
-I am a first-year CSE student with a growing interest in technology, programming, and problem-solving. I am currently exploring the fundamentals of computer science and building my digital and technical skills step by step.
+I am a Second-year CSE student with a growing interest in technology, programming, and problem-solving. I am currently exploring the fundamentals of computer science and building my digital and technical skills step by step.
 
 ---
 
